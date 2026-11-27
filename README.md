@@ -1,23 +1,21 @@
-### Hi there 👋
-- 🔭 I'm a Software Engineer focused on Java Web applications
-- 🌱 I’m currently learning new front-end frameworks
-- 🔧 Building the future, one commit at a time. Let's connect and collaborate on exciting projects! 💬
-- 📫 How to reach me:
-{ 
-"email"     : "yurilimmarabelo@gmail.com",
-"linkedin"  : "[yurilimma](https://www.linkedin.com/in/yurilimma/)"  
-}
-<!--
-**yurilimma/yurilimma** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Yuri Lima
 
-Here are some ideas to get you started:
+**Senior Java Backend Engineer | Spring Boot | Microservices | Kafka**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Software Engineer with 10 years of experience building and maintaining backend applications, primarily with Java. My work includes Spring Boot services, microservice-based systems, asynchronous messaging with Kafka, batch processing, and relational databases.
+
+I have contributed to systems in financial services and the public sector, with a focus on reliable services, production support, and observability.
+
+### Core technologies
+
+- **Languages:** Java 11, 17 and 21
+- **Backend:** Spring Boot, Spring Batch, REST APIs, microservices
+- **Messaging:** Apache Kafka
+- **Databases:** Oracle, PostgreSQL
+- **Observability:** ELK, Grafana, Prometheus, APM
+- **Infrastructure:** Docker; Kubernetes proof-of-concept experience
+
+### Connect
+
+- [LinkedIn](https://www.linkedin.com/in/yurilimma/)
+- [Email](mailto:yurilimmarabelo@gmail.com)
